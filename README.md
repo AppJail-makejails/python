@@ -127,20 +127,6 @@ build:
         PYVER: "3"
         NO_PKGCLEAN: "1"
       cache_dirs: ["pkgcache0:/var/cache/pkg"]
-    - tag: 15.1-2
-      containerfile: Containerfile
-      args:
-        FREEBSD_RELEASE: "15.1"
-        PYVER: "2"
-        NO_PKGCLEAN: "1"
-      cache_dirs: ["pkgcache0:/var/cache/pkg"]
-    - tag: 15.1-27
-      containerfile: Containerfile
-      args:
-        FREEBSD_RELEASE: "15.1"
-        PYVER: "27"
-        NO_PKGCLEAN: "1"
-      cache_dirs: ["pkgcache0:/var/cache/pkg"]
     - tag: 15.1-311
       containerfile: Containerfile
       args:
